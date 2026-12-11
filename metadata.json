@@ -1,0 +1,8 @@
+{
+  "name": "ChessPilot — Расширение для Chrome",
+  "description": "Локальный шахматный помощник, разбор партий и тренажёр ошибок в формате расширения Chrome (Manifest V3).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
